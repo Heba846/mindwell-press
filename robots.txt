@@ -3,4 +3,45 @@ Allow: /
 Disallow: /cards/
 Disallow: /resources/when-group-gets-stuck/
 
+# AI answer engines: public guides may be read and cited
+User-agent: GPTBot
+Allow: /
+Disallow: /cards/
+Disallow: /resources/when-group-gets-stuck/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /cards/
+Disallow: /resources/when-group-gets-stuck/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /cards/
+Disallow: /resources/when-group-gets-stuck/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /cards/
+Disallow: /resources/when-group-gets-stuck/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /cards/
+Disallow: /resources/when-group-gets-stuck/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /cards/
+Disallow: /resources/when-group-gets-stuck/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /cards/
+Disallow: /resources/when-group-gets-stuck/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /cards/
+Disallow: /resources/when-group-gets-stuck/
+
 Sitemap: https://thoughtkindpress.com/sitemap.xml
