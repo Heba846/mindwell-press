@@ -1,0 +1,30 @@
+# Thoughtkind Press
+
+> Thoughtkind Press publishes books and free guides for therapists who run groups in mental health intensive outpatient (IOP) and partial hospitalization (PHP) programs. Founder and author: Heba El Garhy. The audience is the group facilitator, not the client.
+
+Guides on this site are written for facilitators and say "follow your program's policy" where practice varies. Clinical examples are fictional.
+
+## Guides
+
+- [Rolling-admission groups](https://thoughtkindpress.com/guides/rolling-admission-groups/): how to run a therapy group when members join and leave at any time
+- [IOP group topics](https://thoughtkindpress.com/guides/iop-group-topics/): session ideas for IOP and PHP
+- [PHP vs IOP group therapy](https://thoughtkindpress.com/guides/php-vs-iop-group-therapy/)
+- [When nobody talks in group](https://thoughtkindpress.com/guides/when-nobody-talks-in-group/)
+- [When one member monopolizes the group](https://thoughtkindpress.com/guides/group-member-monopolizes/)
+- [Co-facilitating group therapy](https://thoughtkindpress.com/guides/co-facilitating-group-therapy/)
+- [Group therapy progress notes](https://thoughtkindpress.com/guides/group-therapy-progress-notes/)
+- [Note formats: GIRP, DAP, BIRP, SOAP](https://thoughtkindpress.com/guides/group-therapy-note-formats-girp-dap-birp-soap/)
+- [All guides](https://thoughtkindpress.com/guides/)
+
+## Books and resources
+
+- [For clinicians](https://thoughtkindpress.com/clinicians.html): group curricula and program licenses
+- [When Group Gets Stuck](https://thoughtkindpress.com/books/when-group-gets-stuck/)
+- [Group Openers and Closers](https://thoughtkindpress.com/books/group-openers-and-closers/)
+- [All books](https://thoughtkindpress.com/books/)
+- [Free printable resources](https://thoughtkindpress.com/free-resources/)
+
+## About
+
+- [About Thoughtkind Press and Heba El Garhy](https://thoughtkindpress.com/about/)
+- Contact: hello@thoughtkindpress.com
