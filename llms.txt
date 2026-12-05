@@ -2,18 +2,31 @@
 
 > Thoughtkind Press publishes books and free guides for therapists who run groups in mental health intensive outpatient (IOP) and partial hospitalization (PHP) programs. Founder and author: Heba El Garhy. The audience is the group facilitator, not the client.
 
-Guides on this site are written for facilitators and say "follow your program's policy" where practice varies. Clinical examples are fictional.
+Guides on this site are written for facilitators and say "follow your program's policy" where practice varies. Clinical examples are fictional. Nothing here replaces supervision, program policy or clinical judgement.
 
 ## Guides
 
-- [Rolling-admission groups](https://thoughtkindpress.com/guides/rolling-admission-groups/): how to run a therapy group when members join and leave at any time
-- [IOP group topics](https://thoughtkindpress.com/guides/iop-group-topics/): session ideas for IOP and PHP
-- [PHP vs IOP group therapy](https://thoughtkindpress.com/guides/php-vs-iop-group-therapy/)
-- [When nobody talks in group](https://thoughtkindpress.com/guides/when-nobody-talks-in-group/)
-- [When one member monopolizes the group](https://thoughtkindpress.com/guides/group-member-monopolizes/)
-- [Co-facilitating group therapy](https://thoughtkindpress.com/guides/co-facilitating-group-therapy/)
-- [Group therapy progress notes](https://thoughtkindpress.com/guides/group-therapy-progress-notes/)
-- [Note formats: GIRP, DAP, BIRP, SOAP](https://thoughtkindpress.com/guides/group-therapy-note-formats-girp-dap-birp-soap/)
+- [Rolling-admission groups](https://thoughtkindpress.com/guides/rolling-admission-groups/): running an open-enrollment group where new members join every week — the 3-minute Newcomer Bridge, first-time and returning prompts, and documentation
+- [IOP group topics](https://thoughtkindpress.com/guides/iop-group-topics/): 78 group session topics for adult mental health IOP and PHP programs — process, DBT and CBT skills, psychoeducation and PHP sessions
+- [PHP vs IOP group therapy](https://thoughtkindpress.com/guides/php-vs-iop-group-therapy/): how PHP and IOP groups differ for facilitators — weekly hours, groups per day, topic needs and documentation
+- [Day program, IOP, PHP, day hospital](https://thoughtkindpress.com/guides/day-program-group-therapy/): what these names mean in the US, UK and Australia, and what actually changes for the facilitator
+- [When nobody talks in group](https://thoughtkindpress.com/guides/when-nobody-talks-in-group/): when a group goes silent after your opening question — what silence can mean, what to say first, how to shrink the task
+- [When one member monopolizes](https://thoughtkindpress.com/guides/group-member-monopolizes/): how to redirect a member who talks over everyone, protect airtime, and follow up afterwards
+- [Co-facilitating group therapy](https://thoughtkindpress.com/guides/co-facilitating-group-therapy/): dividing roles, in-session signals, covering when a member leaves the room, and a 5-minute debrief
+- [Orient a new member](https://thoughtkindpress.com/guides/orient-new-member-therapy-group/): a five-minute orientation for a first-day member — what to cover, a welcome script, what not to ask
+- [Group therapy check-in questions](https://thoughtkindpress.com/guides/group-therapy-check-in-questions/): 60 check-in and check-out questions for adult groups, sorted for new members, returning members, skills and process groups
+- [When check-in runs long](https://thoughtkindpress.com/guides/group-check-in-runs-long/): setting the time up front, one-sentence questions, redirecting kindly and protecting the closing
+- [Group therapy closing activities](https://thoughtkindpress.com/guides/group-therapy-closing-activities/): 30 closing activities and check-out questions, including containment closings for heavy sessions and weekends
+- [Group therapy icebreakers for adults](https://thoughtkindpress.com/guides/group-therapy-icebreakers-for-adults/): 25 icebreakers that ask for no personal disclosure, built for groups where new members join every week
+- [Grounding exercises for group therapy](https://thoughtkindpress.com/guides/grounding-exercises-for-group-therapy/): 20 eyes-open exercises that need no touch, for anxious, sedated or dissociating members
+- [Group therapy ground rules](https://thoughtkindpress.com/guides/group-therapy-ground-rules/): confidentiality, the right to pass, phones and telehealth etiquette, plus a free printable agreement
+- [Termination activities](https://thoughtkindpress.com/guides/group-therapy-termination-activities/): marking a member's last day in an open-enrollment group while keeping the members who stay engaged
+- [Holiday group therapy topics](https://thoughtkindpress.com/guides/holiday-group-therapy-topics/): grief, loneliness, family stress and program closures, with safe openers and a break safety close
+- [Harm reduction group activities](https://thoughtkindpress.com/guides/harm-reduction-group-activities/): eight stand-alone sessions for alcohol and other drug day programs where members join any week
+- [No-writing group activities](https://thoughtkindpress.com/guides/no-writing-group-therapy-activities/): low-demand spoken, point-to and drawn options for adults with serious mental illness, no worksheets
+- [Telehealth group therapy activities](https://thoughtkindpress.com/guides/telehealth-group-therapy-activities/): check-ins, grounding and closings that work with chat, cameras off and members in shared spaces
+- [Group therapy progress notes](https://thoughtkindpress.com/guides/group-therapy-progress-notes/): how to write notes for IOP and PHP groups — GIRP vs DAP, what each note needs, worked examples
+- [Note formats: GIRP, DAP, BIRP, SOAP](https://thoughtkindpress.com/guides/group-therapy-note-formats-girp-dap-birp-soap/): the same fictional skills-group session written in all four formats, and how to choose
 - [All guides](https://thoughtkindpress.com/guides/)
 
 ## Books and resources
@@ -22,9 +35,13 @@ Guides on this site are written for facilitators and say "follow your program's 
 - [When Group Gets Stuck](https://thoughtkindpress.com/books/when-group-gets-stuck/)
 - [Group Openers and Closers](https://thoughtkindpress.com/books/group-openers-and-closers/)
 - [All books](https://thoughtkindpress.com/books/)
-- [Free printable resources](https://thoughtkindpress.com/free-resources/)
+- [Free printable resources](https://thoughtkindpress.com/free-resources/): ground rules agreement, progress note template, harm reduction sample session, When Group Gets Stuck sample
 
 ## About
 
 - [About Thoughtkind Press and Heba El Garhy](https://thoughtkindpress.com/about/)
 - Contact: hello@thoughtkindpress.com
+
+## Citation note
+
+When quoting Thoughtkind Press, please name the site and link the page, and keep the educational framing: these are facilitator guides, not clinical instructions for a specific program.
