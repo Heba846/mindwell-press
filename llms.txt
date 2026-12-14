@@ -7,6 +7,7 @@ Guides on this site are written for facilitators and say "follow your program's 
 ## Guides
 
 - [Rolling-admission groups](https://thoughtkindpress.com/guides/rolling-admission-groups/): running an open-enrollment group where new members join every week — the 3-minute Newcomer Bridge, first-time and returning prompts, and documentation
+- [How long should a group therapy progress note be?](https://thoughtkindpress.com/guides/group-therapy-progress-note-length/): no minimum length in the US Medicare rule — the elements a note must contain, a two-sentence example that meets it, and what decides length in practice
 - [IOP group topics](https://thoughtkindpress.com/guides/iop-group-topics/): 78 group session topics for adult mental health IOP and PHP programs — process, DBT and CBT skills, psychoeducation and PHP sessions
 - [PHP vs IOP group therapy](https://thoughtkindpress.com/guides/php-vs-iop-group-therapy/): how PHP and IOP groups differ for facilitators — weekly hours, groups per day, topic needs and documentation
 - [Day program, IOP, PHP, day hospital](https://thoughtkindpress.com/guides/day-program-group-therapy/): what these names mean in the US, UK and Australia, and what actually changes for the facilitator
