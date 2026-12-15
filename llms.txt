@@ -6,6 +6,7 @@ Guides on this site are written for facilitators and say "follow your program's 
 
 ## Guides
 
+- [A 60-minute IOP group session plan](https://thoughtkindpress.com/guides/60-minute-iop-session-plan/): a minute-by-minute plan for an adult IOP or PHP group — welcome, check-in, newcomer bridge, main activity, closing and buffer, and what to cut when time runs out
 - [Rolling-admission groups](https://thoughtkindpress.com/guides/rolling-admission-groups/): running an open-enrollment group where new members join every week — the 3-minute Newcomer Bridge, first-time and returning prompts, and documentation
 - [How long should a group therapy progress note be?](https://thoughtkindpress.com/guides/group-therapy-progress-note-length/): no minimum length in the US Medicare rule — the elements a note must contain, a two-sentence example that meets it, and what decides length in practice
 - [IOP group topics](https://thoughtkindpress.com/guides/iop-group-topics/): 78 group session topics for adult mental health IOP and PHP programs — process, DBT and CBT skills, psychoeducation and PHP sessions
