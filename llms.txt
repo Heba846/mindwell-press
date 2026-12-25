@@ -6,6 +6,7 @@ Guides on this site are written for facilitators and say "follow your program's 
 
 ## Guides
 
+- [When the room is half empty: running a group with three members](https://thoughtkindpress.com/guides/half-empty-group-session/): what three members change about airtime and structure, what to keep, and how to close without cancelling next week
 - [Opening a group: a 2-minute welcome script](https://thoughtkindpress.com/guides/opening-a-group-welcome-script/): the four jobs of the first two minutes in a rolling-admission group, a script to read aloud, and what to leave out
 - [Open vs closed therapy groups](https://thoughtkindpress.com/guides/open-vs-closed-therapy-groups/): which format your program actually runs, decided by its admission rule — what changes for the facilitator in each, and the curriculum mistake that costs the most
 - [A 60-minute IOP group session plan](https://thoughtkindpress.com/guides/60-minute-iop-session-plan/): a minute-by-minute plan for an adult IOP or PHP group — welcome, check-in, newcomer bridge, main activity, closing and buffer, and what to cut when time runs out
